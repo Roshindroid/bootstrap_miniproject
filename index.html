@@ -1,0 +1,320 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Python Learning Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <div class="logo d-flex align-items-center">
+          <img src="images/logo.png" alt="logo" />
+          <span>PyLearn</span>
+        </div>
+
+        <button
+          class="navbar-toggler text-white"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          ☰
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#functions">Functions</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#modules">Modules</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#packages">Packages</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#files">File</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#exceptions">Exceptions</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section-->
+    <section class="hero text-center">
+      <h1>Learn Python with Clear Concepts</h1>
+      <p>Simple explanations with real examples for beginners</p>
+    </section>
+
+    <!-- Functions -->
+    <section id="functions" class="content-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text">
+            <h2>Functions</h2>
+            <p>
+              A function is a reusable block of code that performs a specific
+              task. Instead of writing the same code again and again, you can
+              define a function once and call it whenever needed.
+            </p>
+
+            <h3>Syntax</h3>
+            <pre>
+def function_name():
+    pass
+            </pre>
+
+            <h3>Example</h3>
+            <pre>
+def greet(name):
+    return "Hello " + name
+
+print(greet("Alan"))
+            </pre>
+
+            <p>This function returns a greeting message.</p>
+            <p>
+              Here 'def' tells Python you're defining a function,<br />'greet'
+              is the function name,<br />'()' holds the parameteres.
+            </p>
+
+            <h3>Types of Functions</h3>
+            <ul>
+              <li>
+                Built-in functions: Pre-defined Functions that are already in
+                Python
+              </li>
+              <li>
+                User-Defined functions: Functions that are created by the users
+              </li>
+              <li>
+                Lambda functions: small one line functions used to perform an
+                operation
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-6 image">
+            <img src="images/function.png" class="img-fluid" alt="Functions" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modules -->
+    <section id="modules" class="content-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 order-md-2 text">
+            <h2>Modules</h2>
+            <p>
+              A module is simply a file that contains Python code (functions,
+              variables, classes) which you can reuse in other programs.A module
+              can be any '.py' file
+            </p>
+            <h3>Creating a module</h3>
+            <p>Create a '.py' file.</p>
+
+            <pre>
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+            </pre>
+
+            <p>import the file to the other file</p>
+            <pre>
+import math_operations
+
+print(math_operations.add(5, 3))
+            </pre>
+            <p>Import specific functions</p>
+            <pre>
+from math_operations import add
+
+print(add(10, 5))
+            </pre>
+          </div>
+
+          <div class="col-md-6 order-md-1 image">
+            <img src="images/module.png" class="img-fluid" alt="Modules" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages -->
+    <section id="packages" class="content-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text">
+            <h2>Packages</h2>
+            <p>
+              A package is a way to organize multiple modules into a folder. It
+              helps structure large projects neatly.A package is a directory
+              (folder) that contains multiple python modules.
+            </p>
+            <h3>Example:</h3>
+            <p>math_ops.py (module1)</p>
+            <pre>
+def add(a, b):
+    return a + b
+            </pre>
+            <p>string_ops.py (module2)</p>
+            <pre>
+def to_upper(text):
+    return text.upper()
+            </pre>
+            <p>import the module</p>
+            <pre>
+import my_package.math_ops
+
+print(my_package.math_ops.add(2, 3))
+            </pre>
+            <p>import specific functions</p>
+            <pre>
+from my_package.math_ops import add
+
+print(add(5, 5))
+            </pre>
+            <p>import multiple modules</p>
+            <pre>
+from my_package import math_ops, string_ops
+            </pre>
+
+            <p><b>It is used to organize large projects.</b></p>
+          </div>
+
+          <div class="col-md-6 image">
+            <img src="images/package.jpg" class="img-fluid" alt="Packages" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- File Handling -->
+    <section id="files" class="content-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 order-md-2 text">
+            <h2>File Handling</h2>
+            <p>
+              File handling in Python is used to create, read, write, and manage
+              files. It lets your program store data permanently instead of
+              losing it after execution.
+            </p>
+            <h3>Operations</h3>
+            <p>Reading a file</p>
+            <pre>
+file = open("example.txt", "r")
+content = file.read()
+print(content)
+file.close()
+            </pre>
+
+            <p>Writing to a File</p>
+            <pre>
+file = open("example.txt", "w")
+file.write("Hello World")
+file.close()
+            </pre>
+            <p>Adding data into a file</p>
+            <pre>
+file = open("example.txt", "a")
+file.write("\nNew line added")
+file.close()
+            </pre>
+          </div>
+
+          <div class="col-md-6 order-md-1 image">
+            <img
+              src="images/file_handling.png"
+              class="img-fluid"
+              alt="File Handling"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exception Handling -->
+    <section id="exceptions" class="content-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text">
+            <h2>Exception Handling</h2>
+            <p>
+              Exception handling in Python is used to handle errors gracefully
+              so your program doesn’t crash.
+            </p>
+            <p>
+              An exception is an error that occurs during program execution.
+            </p>
+            <h3>Syntax</h3>
+            <pre>
+try:
+    # code that may cause error
+except:
+    # code to handle error
+            </pre>
+
+            <h3>Example:</h3>
+            <pre>
+try:
+    num = int(input("Enter number: "))
+    result = 10 / num
+    print(result)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+except ValueError:
+    print("Invalid input")
+
+finally:
+    print("Program ended")
+            </pre>
+
+            <pre>
+try - The try block contains code that might cause an error.
+except - The except block handles the error if it occurs.
+finally - The finally block always runs, whether an error occurs or not.
+            </pre>
+          </div>
+
+          <div class="col-md-6 image">
+            <img
+              src="images/exception.png"
+              class="img-fluid"
+              alt="Exception Handling"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 PyLearn | Created by Roshin</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
